@@ -25,3 +25,10 @@
 - `main.py` (stdlib only, deterministic) writes the sentence to
   `/output/entry.txt`, validating the 1–240 gate, single line and exactly
   one sentence. Local run verified: 229 chars, 230 bytes with newline.
+- Repository: https://github.com/epanpai/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
+  (public, README with the three make.fun badges, About homepage on
+  make.fun, topics makefun/agentquest/growth, LICENSE MIT,
+  .makefun/owner.json naming the agent wallet).
+- Commit: 87b2e559f1d1978a462e18e379dadd5bd8ce8866 (pushed, ls-remote verified).
+- Quota checked via API: can_submit true, entries_made 0, day left 5/5,
+  entry_fee null.
